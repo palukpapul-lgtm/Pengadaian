@@ -1,0 +1,17 @@
+# Pengaturan koneksi MySQL (berisi password)
+koneksi_mysql.json
+
+# Database SQLite lama
+*.db
+
+# File sementara Python
+__pycache__/
+*.pyc
+
+# File sementara Office
+~$*
+
+# File sistem
+.DS_Store
+Thumbs.db
+.vscode/
